@@ -192,6 +192,7 @@ table.fm th{width:38%;font-weight:600}table.nt.fm td,table.nt.lt td{font-size:16
 .wl{display:flex;gap:12px;align-items:center;border:2px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:8px;border-left-width:6px}.wl.hd{border-left-color:var(--green)}
 .wb{display:flex;gap:6px;align-items:center;flex:0 0 auto}.we{font-size:17px;font-weight:600;color:var(--navy);line-height:1.6}.we.qs{line-height:2.2}.wv{color:var(--blue);font-size:15px}.hid{filter:blur(6px);user-select:none}
 @media (max-width:520px){nav.tabs{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}.tab{padding:8px 13px;font-size:14.5px;min-height:40px}.wb{flex-direction:column}.wl{align-items:flex-start}}
+.nts .qa{font-weight:700;color:var(--navy);line-height:1.5;margin-top:10px}
 </style></head>
 <body>
 <header class="top"><div class="wrap">
@@ -203,8 +204,8 @@ table.fm th{width:38%;font-weight:600}table.nt.fm td,table.nt.lt td{font-size:16
 <script>
 const AUD={};
 const DATA={};
-const META={"dauvao": {"n": 1, "steps": {"dv-1": 1}}, "u1": {"n": 7, "steps": {"u1-1": 9, "u1-2": 9, "u1-3": 9, "u1-4": 9, "u1-5": 9, "u1-6": 9, "u1-test": 1}}, "u2": {"n": 8, "steps": {"u2-1": 9, "u2-2": 9, "u2-3": 9, "u2-4": 9, "u2-5": 9, "u2-6": 9, "u2-7": 9, "u2-test": 1}}};
-const VER='20261224b',WEB_KEY='dtil-8ufRwuJrvmyUhTlg',LOP_NAME='IELTS Listening',PAGE='hub';const FILES={"hub": "ielts_listening.html", "dauvao": "ielts_l_dauvao.html", "u1": "ielts_l_unit1.html", "u2": "ielts_l_unit2.html"};
+const META={"dauvao": {"n": 1, "steps": {"dv-1": 1}}, "u1": {"n": 7, "steps": {"u1-1": 9, "u1-2": 9, "u1-3": 9, "u1-4": 9, "u1-5": 9, "u1-6": 9, "u1-test": 1}}, "u2": {"n": 8, "steps": {"u2-1": 9, "u2-2": 9, "u2-3": 9, "u2-4": 9, "u2-5": 9, "u2-6": 9, "u2-7": 9, "u2-test": 1}}, "u3": {"n": 7, "steps": {"u3-1": 9, "u3-2": 9, "u3-3": 9, "u3-4": 9, "u3-5": 9, "u3-test": 1, "u3-tong": 1}}};
+const VER='20261224c',WEB_KEY='dtil-8ufRwuJrvmyUhTlg',LOP_NAME='IELTS Listening',PAGE='hub';const FILES={"hub": "ielts_listening.html", "dauvao": "ielts_l_dauvao.html", "u1": "ielts_l_unit1.html", "u2": "ielts_l_unit2.html", "u3": "ielts_l_unit3.html"};
 const RESULT_URL='https://script.google.com/macros/s/AKfycbwNvUxqawuF1CsfCmNbACWGQy-cuUydZNQ4qQz70BrIPYUd4SQze2BSPh7cvCx963k3/exec';
 const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
 const SECS=[{"k": "dauvao", "short": "Đầu vào", "name": "Kiểm tra đầu vào", "vi": "20 câu, 4 phần, khoảng 12 phút", "desc": "20 câu · 4 phần · khoảng 12 phút", "bg": "linear-gradient(135deg,#0F766E,#14B8A6)"}, {"k": "u1", "short": "Unit 1", "name": "Unit 1 · Letters & Numbers", "vi": "Chữ cái, số, giá tiền, ngày giờ, số điện thoại", "desc": "Chữ cái, số, giá tiền, ngày giờ, số điện thoại", "bg": "linear-gradient(135deg,#9F1239,#E11D48)"}, {"k": "u2", "short": "Unit 2", "name": "Unit 2 · Forms, Notes & Tables", "vi": "Điền form, ghi chú, bảng", "desc": "Điền form, ghi chú, bảng", "bg": "linear-gradient(135deg,#1D3557,#2346A8)"}, {"k": "u3", "short": "Unit 3", "name": "Unit 3 · Short Answers", "vi": "Trả lời câu hỏi ngắn", "desc": "Trả lời câu hỏi ngắn", "bg": "linear-gradient(135deg,#7C3AED,#A855F7)"}, {"k": "u4", "short": "Unit 4", "name": "Unit 4 · Gap-filling Practice", "vi": "Luyện điền từ cả bài dài", "desc": "Luyện điền từ cả bài dài", "bg": "linear-gradient(135deg,#0F766E,#14B8A6)"}, {"k": "u5", "short": "Unit 5", "name": "Unit 5 · Dictation Listening", "vi": "Chép chính tả đoạn dài", "desc": "Chép chính tả đoạn dài", "bg": "linear-gradient(135deg,#9F1239,#E11D48)"}, {"k": "u6", "short": "Unit 6", "name": "Unit 6 · Map Labelling", "vi": "Bản đồ, chỉ đường", "desc": "Bản đồ, chỉ đường", "bg": "linear-gradient(135deg,#1D3557,#2346A8)"}, {"k": "u7", "short": "Unit 7", "name": "Unit 7 · Multiple Choice", "vi": "Trắc nghiệm", "desc": "Trắc nghiệm", "bg": "linear-gradient(135deg,#7C3AED,#A855F7)"}, {"k": "u8", "short": "Unit 8", "name": "Unit 8 · Matching", "vi": "Nối thông tin", "desc": "Nối thông tin", "bg": "linear-gradient(135deg,#0F766E,#14B8A6)"}, {"k": "u9", "short": "Unit 9", "name": "Unit 9 · Diagram Labelling", "vi": "Sơ đồ, hình vẽ", "desc": "Sơ đồ, hình vẽ", "bg": "linear-gradient(135deg,#9F1239,#E11D48)"}];
@@ -214,7 +215,7 @@ function hasStep(d,s){if(s==='vprac')return !!(d.vocab&&d.vocab.length);if(s==='
 const stepsOf=d=>STEPS.filter(s=>hasStep(d,s[0]));
 const allDe=()=>DATA[PAGE]||[];
 const secOf=()=>SECS.find(s=>s.k===PAGE);
-const deLabel=d=>secOf(d).short+' · '+(d.exam?(d.exam==='place'?'Kiểm tra đầu vào':'Kiểm tra cuối unit'):d.code+': '+d.title);
+const deLabel=d=>secOf(d).short+' · '+(d.exam?({place:'Kiểm tra đầu vào',review:d.code}[d.exam]||'Kiểm tra cuối unit'):d.code+': '+d.title);
 /* ---------- lưu trên máy ---------- */
 const store={get(k,d){try{const v=localStorage.getItem('dtil_'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('dtil_'+k,JSON.stringify(v))}catch(e){}}};
 let progress=store.get('progress',{});let attempts=store.get('attempts',{});
@@ -304,14 +305,16 @@ function blocksHtml(B){return B.map(b=>{
  if(b.t==='form')return `<div class="tw"><table class="nt fm">${b.rows.map(r=>{const l=r[0].replace(/^\d+\.\s*/,'');return l?`<tr><th>${esc(l)}</th><td>${gaps(r[1])}</td></tr>`:`<tr><td>${gaps(r[1])}</td></tr>`}).join('')}</table></div>`;
  if(b.t==='table')return `<div class="tw"><table class="nt lt">${b.rows.map((r,i)=>`<tr>${r.map((c,j)=>i?`<td data-h="${esc(b.rows[0][j])}">${gaps(c)}</td>`:`<th>${gaps(c)}</th>`).join('')}</tr>`).join('')}</table></div>`;
  if(b.t==='notes')return `<div class="nts">${b.items.map(x=>x[0]==='*'?`<b>${esc(x.slice(1))}</b>`:`<div>• <span>${gaps(x.slice(2))}</span></div>`).join('')}</div>`;
+ if(b.t==='qa')return `<div class="nts">${b.rows.map(r=>`${r[0]?`<div class="qa">${esc(r[0])}</div>`:''}<div>${gaps(r[1])}</div>`).join('')}</div>`;
  if(b.t==='mc')return `<div class="mcq" data-mc="${b.n}"><div class="q"><span class="gn">${b.n}</span> ${esc(b.q)}</div><div class="opts">${b.o.map((o,k)=>`<button class="opt" type="button" data-l="${'ABC'[k]}"><b>${'ABC'[k]}</b>&nbsp; ${esc(o)}</button>`).join('')}</div></div>`;
  if(b.t==='sel')return `<div class="selr"><span class="gn">${b.n}</span><b>${esc(b.x)}</b><select data-n="${b.n}" aria-label="Câu ${b.n}"><option value="">Chọn</option>${b.o.split('').map(o=>`<option>${o}</option>`).join('')}</select></div>`;
  if(b.t==='svg')return `<div style="margin:12px 0">${b.x}</div>`;return ''}).join('')}
 function bindMc(){$$('[data-mc]').forEach(q=>q.querySelectorAll('.opt').forEach(o=>o.onclick=()=>{if(q.dataset.done)return;q.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel','no'));o.classList.add('sel');q.dataset.v=o.dataset.l}))}
 const getV=n=>{const q=$(`[data-mc="${n}"]`);if(q)return q.dataset.v||'';return ($(`[data-n="${n}"]`)||{}).value||''};
 function markV(n,ok){const q=$(`[data-mc="${n}"]`);if(q){const s=q.querySelector('.sel');if(s)s.classList.add(ok?'ok':'no');if(ok)q.dataset.done=1;return}const e=$(`[data-n="${n}"]`);if(!e)return;e.classList.toggle('ok',ok);e.classList.toggle('no',!ok);if(ok){e.readOnly=true;if(e.tagName==='SELECT')e.disabled=true}}
+function grade(p,ns){const o={};ns.forEach(n=>o[n]=okAns(p.ans[n][0],getV(n)));(p.any||[]).forEach(g=>{const left=g.slice();g.forEach(n=>{const k=left.findIndex(m=>okAns(p.ans[m][0],getV(n)));o[n]=k>=0;if(k>=0)left.splice(k,1)})});return o}
 const nums=p=>Object.keys(p.ans).map(Number).sort((a,b)=>a-b);
-const ansTxt=(p,n)=>{const a=first(p.ans[n][0]);const m=p.blocks.find(b=>b.t==='mc'&&b.n===n);return m?a+' – '+m.o['ABC'.indexOf(a)]:a};
+const ansTxt=(p,n)=>{const g=(p.any||[]).find(x=>x.includes(n));if(g)return g.map(m=>first(p.ans[m][0])).join(' / ')+' (thứ tự nào cũng được)';const a=first(p.ans[n][0]);const m=p.blocks.find(b=>b.t==='mc'&&b.n===n);return m?a+' – '+m.o['ABC'.indexOf(a)]:a};
 /* ---------- khung một bài nghe ---------- */
 function passShell(d,p,i,N,extra){return `<div class="subt">${esc(p.title)}</div><p class="hint" style="margin:0 0 10px">${esc(p.vi)}${extra||''}</p><div id="plr"></div><div class="qs">${blocksHtml(p.blocks)}</div><div class="fb" id="fb" style="margin-top:10px"></div><div class="row" style="justify-content:flex-start"><button class="btn" type="button" id="ck">Nộp bài</button></div><div id="after"></div>`}
 /* ---------- trang chủ & danh sách ---------- */
@@ -358,7 +361,7 @@ function vListen(d){let pi=0,score=0,total=0;const mine={},bad=[];
     store.set('ans_'+d.id,mine);report(d,'listen',score,total,bad.join('\n'));finish(d,'listen',`Lần nộp đầu tiên em đúng <b>${score}/${total}</b> câu.<br>Bước sau em nghe lại kèm lời thoại để hiểu vì sao đúng, vì sao sai.`)}};
   $('#ck').onclick=()=>{const blank=N.filter(n=>!getV(n).trim());
    if(!tries&&blank.length&&!$('#ck').dataset.c){$('#ck').dataset.c=1;$('#ck').textContent='Vẫn nộp bài';fb('bad',`Em còn bỏ trống câu ${blank.join(', ')}. Em nghe thêm rồi điền, hoặc đoán một đáp án nhé.`);return}
-   tries++;const wrong=[];N.forEach(n=>{const v=getV(n),ok=okAns(p.ans[n][0],v);markV(n,ok);if(!ok)wrong.push(n);
+   tries++;const wrong=[],G=grade(p,N);N.forEach(n=>{const v=getV(n),ok=G[n];markV(n,ok);if(!ok)wrong.push(n);
     if(tries===1){total++;if(ok)score++;else bad.push(`${p.title} · Câu ${n}: HS "${v}" | Đúng: ${ansTxt(p,n)}`);mine[pi+':'+n]={v,ok}}});
    if(tries===1)pl.unlock();$('#ck').textContent='Nộp lại';
    if(!wrong.length){fb('good',tries===1?'Tuyệt vời! Em đúng hết ngay lần đầu.':'Đúng hết rồi!');done();return}
@@ -421,13 +424,13 @@ function vDict(d){const Q=d.dict;let i=0,firstOk=0;const log=[];
  show()}
 /* ---------- Kiểm tra: nghe 1 lần, nộp 1 lần ---------- */
 function vTest(d){const P=d.test,T=P.reduce((a,p)=>a+nums(p).length,0);
- $('#pn').innerHTML=`<div class="ex"><h2 style="margin:0">${d.exam==='place'?'Bài kiểm tra đầu vào':d.exam?'Bài kiểm tra cuối unit':'Bài kiểm tra ngắn'}</h2><p class="sub" style="margin:0">${T} câu${P.length>1?` · ${P.length} phần`:''}. Mỗi bài chỉ <b>nghe 1 lần</b> ở tốc độ bình thường và nộp <b>1 lần</b>, giống thi thật.<br>Em đeo tai nghe, tìm chỗ yên tĩnh rồi hãy bắt đầu.${d.exam==='unit'?`<br>Đúng từ <b>${Math.ceil(T*PASS/100)}/${T}</b> câu là đạt.`:d.exam==='place'?'<br>Câu nào không nghe được thì em cứ để trống, không sao cả.':''}</p><button class="btn" type="button" id="go">Bắt đầu</button></div>`;
+ $('#pn').innerHTML=`<div class="ex"><h2 style="margin:0">${d.exam==='place'?'Bài kiểm tra đầu vào':d.exam==='review'?'Bài tổng hợp':d.exam?'Bài kiểm tra cuối unit':'Bài kiểm tra ngắn'}</h2><p class="sub" style="margin:0">${T} câu${P.length>1?` · ${P.length} phần`:''}. Mỗi bài chỉ <b>nghe 1 lần</b> ở tốc độ bình thường và nộp <b>1 lần</b>, giống thi thật.<br>Em đeo tai nghe, tìm chỗ yên tĩnh rồi hãy bắt đầu.${d.exam==='unit'?`<br>Đúng từ <b>${Math.ceil(T*PASS/100)}/${T}</b> câu là đạt.`:d.exam==='place'?'<br>Câu nào không nghe được thì em cứ để trống, không sao cả.':''}</p><button class="btn" type="button" id="go">Bắt đầu</button></div>`;
  let pi=0;const res=[];
  const part=()=>{const p=P[pi];stopAll();$('#pn').innerHTML=passShell(d,p,pi,P.length,P.length>1?` (${pi+1}/${P.length})`:'');
   const pl=window.PL=new Player($('#plr'),`@${d.id}:test:${pi}`,p,{once:true});pl.msg('Em đọc hết câu hỏi rồi hãy bấm phát.');bindMc();$('#ck').textContent=pi<P.length-1?'Nộp phần này':'Nộp bài';
   $('#ck').onclick=()=>{const b=$('#ck');if(pl.used!==2&&!b.dataset.c){b.dataset.c=1;fb('bad',pl.used?'Bài nghe chưa hết. Nếu em chắc chắn muốn nộp, bấm nút thêm 1 lần nữa.':'Em chưa nghe bài. Bấm nút phát ở trên nhé. Nếu vẫn muốn nộp, bấm nút thêm 1 lần nữa.');b.textContent='Vẫn nộp';return}
    const blank=nums(p).filter(n=>!getV(n).trim());if(blank.length&&!b.dataset.b){b.dataset.b=1;fb('bad',`Em còn bỏ trống câu ${blank.join(', ')}. Bấm nút thêm 1 lần nữa để nộp.`);b.textContent='Vẫn nộp';return}
-   nums(p).forEach(n=>{const v=getV(n);res.push({n,v,ok:okAns(p.ans[n][0],v),p})});pi++;if(pi<P.length){part();window.scrollTo(0,0)}else end()}};
+   const G=grade(p,nums(p));nums(p).forEach(n=>res.push({n,v:getV(n),ok:G[n],p}));pi++;if(pi<P.length){part();window.scrollTo(0,0)}else end()}};
  $('#go').onclick=part;
  const end=()=>{stopAll();const s=res.filter(r=>r.ok).length,pct=Math.round(s/T*100);const by=P.map(p=>{const R=res.filter(r=>r.p===p);return {tag:p.tag,s:R.filter(r=>r.ok).length,t:R.length}});
   const txt=(P.length>1?by.map(b=>`${b.tag}: ${b.s}/${b.t}`).join(' | ')+'\n':'')+res.filter(r=>!r.ok).map(r=>`Sai câu ${r.n}: HS "${r.v}" | Đúng: ${ansTxt(r.p,r.n)}`).join('\n');
@@ -439,7 +442,7 @@ function vTest(d){const P=d.test,T=P.reduce((a,p)=>a+nums(p).length,0);
   else if(d.exam==='unit'){const nx=SECS.find(x=>x.k===d.next),has=nx&&(META[d.next]||{}).n;if(pass)openSec(d.next);
    $('#pn').innerHTML=pass?doneBox(`Em đúng <b>${s}/${T}</b> câu (${pct}%) và đã <b>đạt</b>. Kết quả đã được gửi cho cô.`,has?FILES[d.next]:FILES.hub,has?'Vào '+nx.name:'Về trang chủ',`<ul class="rv">${bars}</ul>${list}`):
     `<div class="done-box"><h2>Em đúng ${s}/${T} câu (${pct}%)</h2><p>Em cần đúng từ ${Math.ceil(T*PASS/100)} câu để đạt. Các câu sai: <b>${res.filter(r=>!r.ok).map(r=>r.n).join(', ')}</b>.<br>Em nghe lại các bài trong unit, chú ý phần yếu bên dưới, rồi làm lại nhé. Kết quả đã được gửi cho cô.</p><ul class="rv">${bars}</ul><div class="row" style="margin-top:12px"><a class="btn" style="text-decoration:none" href="#/">Ôn lại các bài</a><button class="btn ghost" type="button" id="again">Làm lại bài kiểm tra</button></div></div>`}
-  else{const L=allDe(),nd=L[L.indexOf(d)+1];$('#pn').innerHTML=doneBox(`Em đúng <b>${s}/${T}</b> câu. Kết quả đã được gửi cho cô.`,nd?`#/d/${nd.id}`:'#/',nd?'Sang '+nd.code:'Chọn bài khác',list)}
+  else{const L=allDe(),nd=L[L.indexOf(d)+1];$('#pn').innerHTML=doneBox(`Em đúng <b>${s}/${T}</b> câu. Kết quả đã được gửi cho cô.`,nd?`#/d/${nd.id}`:'#/',nd?'Sang '+nd.code:'Chọn bài khác',(P.length>1?`<ul class="rv">${bars}</ul>`:'')+list)}
   if($('#again'))$('#again').onclick=()=>vTest(d);refreshTabs(d);window.scrollTo(0,0)}}
 function refreshTabs(d){const p=progress[d.id]||{};stepsOf(d).forEach((s,i)=>{const t=$$('.tab')[i];if(t)t.innerHTML=`${i+1}. ${s[1]}${p[s[0]]?' <span class="ok">✓</span>':stepOpen(d,s[0])?'':' 🔒'}`})}
 function finish(d,step,msg,extra){const nx=nextOf(d,step);$('#pn').innerHTML=doneBox(msg,nx?`#/d/${d.id}/${nx[0]}`:'#/',nx?('Sang '+nx[1]):'Chọn bài khác',extra);$('#again').onclick=()=>deView(d.id,step);refreshTabs(d)}
@@ -509,7 +512,7 @@ window.addEventListener('hashchange',route);window.addEventListener('pageshow',e
 <div id="dt-brand" aria-hidden="true" style="position:fixed;right:6px;bottom:3px;z-index:2147483646;font:10px/1.2 system-ui,sans-serif;color:rgba(90,70,0,.38);pointer-events:none;user-select:none;-webkit-user-select:none">© D&amp;T Academy · tài liệu nội bộ</div>
 <script>
 /* Tự cập nhật bản mới: chỉ tải file ver_ielts_listening.txt (vài byte), không cần phụ huynh làm mới trang */
-(function(){var VER='20261224b',F='ver_ielts_listening.txt';
+(function(){var VER='20261224c',F='ver_ielts_listening.txt';
  function chk(auto){try{fetch(F+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){t=(t||'').trim();
   if(!/^\d{8}[a-z]?$/.test(t)||t<=VER)return;var k='dt_upd_'+F+t;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1)}catch(e){}
   var busy=/^#\/d\//.test(location.hash)&&!document.querySelector('.done-box');
